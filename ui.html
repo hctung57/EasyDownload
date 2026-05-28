@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Easy Download</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="hero">
+        <div>
+          <p class="tag">Easy Download</p>
+          <h1>Download, Zip, and Merge PDFs fast.</h1>
+          <p class="subtitle">Paste up to 1000 links. Each file up to 10 MB. Runs locally in your browser.</p>
+        </div>
+        <div class="hero-card"></div>
+      </header>
+
+      <main class="layout">
+        <section class="panel main">
+          <label class="field">
+            <span>PDF links (one per line)</span>
+            <textarea id="links" rows="12" placeholder="https://example.com/file1.pdf"></textarea>
+          </label>
+
+          <div class="actions actions-inline">
+            <button id="zipBtn">Download as ZIP</button>
+            <button id="mergeBtn">Merge PDFs</button>
+            <button id="cancelBtn" class="secondary" disabled>Cancel</button>
+          </div>
+          <div id="errorBox" class="errors" hidden></div>
+        </section>
+
+        <aside class="panel side">
+          <section class="status status-large">
+            <div class="status-row">
+              <span id="statusText">Idle</span>
+              <span id="countText">0 / 0</span>
+            </div>
+            <progress id="progress" value="0" max="100"></progress>
+            <div class="progress-meta">
+              <span class="progress-label">Overall progress</span>
+              <span id="progressPercent">0%</span>
+            </div>
+          </section>
+          <div class="file-progress">
+            <h2>File progress</h2>
+            <div class="filter-chips" role="tablist" aria-label="File filters">
+              <button type="button" class="chip active" data-filter="all">All</button>
+              <button type="button" class="chip" data-filter="failed">Failed</button>
+            </div>
+            <ul id="fileList" class="file-list" aria-live="polite"></ul>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <div id="confirmModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <div class="modal-card">
+        <h2 id="confirmTitle">Confirm download</h2>
+        <p id="confirmMessage"></p>
+        <div class="modal-actions">
+          <button id="confirmCancel" class="secondary">Cancel</button>
+          <button id="confirmOk">Continue</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="ui.js"></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#6dd3ff"/>
+      <stop offset="100%" stop-color="#2196f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="url(#g)" />
+
+  <!-- white rounded inner card -->
+  <rect x="18" y="18" width="92" height="92" rx="12" fill="#ffffff" opacity="0.06" />
+
+  <!-- download arrow -->
+  <g transform="translate(32,26)" fill="#ffffff">
+    <!-- arrow shaft -->
+    <rect x="28" y="14" width="12" height="36" rx="6" />
+    <!-- arrow head -->
+    <path d="M34 56 L12 34 L20 26 L34 40 L48 26 L56 34 Z" />
+    <!-- base line -->
+    <rect x="12" y="66" width="56" height="8" rx="4" />
+  </g>
+  <!-- subtle inner glow -->
+  <rect x="22" y="22" width="84" height="84" rx="10" fill="#ffffff" opacity="0.02" />
+</svg>

@@ -2,6 +2,17 @@
 
 Easy Download is a Chrome extension to download many PDF links, then zip or merge them locally. This repo is ready to use: no build steps, no extra installs.
 
+## Download and Extract (Windows)
+1. Open the project GitHub page.
+2. Click **Code** > **Download ZIP**.
+3. Wait for the ZIP to finish downloading (usually in Downloads).
+4. Right-click the .zip file > **Extract All...**.
+5. Choose a short path for extraction, for example `E:\source code\`.
+6. Click **Extract** and wait until it finishes.
+7. Open the extracted folder and make sure it contains [manifest.json](manifest.json).
+
+> If you cloned with Git, skip extraction and open the project folder directly.
+
 ## A-Z Quick Start (Low-code)
 1. Download this repository (zip) or clone it.
 2. Open Chrome and go to:
